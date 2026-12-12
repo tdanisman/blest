@@ -1,6 +1,6 @@
 # BLEST — Batched Leaf-sharing Exact Search over a PCA Trie
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121350.svg)](https://doi.org/10.5281/zenodo.25121350)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121349.svg)](https://doi.org/10.5281/zenodo.25121349)
 
 Code, experiment scripts and raw result logs for the paper
 
@@ -66,7 +66,7 @@ Tested on Windows 11, Intel Core i9-13900K, MSVC 14.44, Python 3.11.
 
 ## Citation
 
-See `CITATION.cff`. Archived on Zenodo: https://doi.org/10.5281/zenodo.25121350 (v1.0.0); the concept DOI https://doi.org/10.5281/zenodo.25121349 always resolves to the latest version.
+See `CITATION.cff`. Archived on Zenodo. The paper uses v1.1.0: https://doi.org/10.5281/zenodo.25122682. The concept DOI https://doi.org/10.5281/zenodo.25121349 always resolves to the latest version.
 
 ## Licence
 
