@@ -1,0 +1,16 @@
+RESULT fashion method=faiss_flat mode=batch threads=1 k=10 blas_threshold=20 ms=0.6074 recall=1.0000
+RESULT sift method=faiss_flat mode=batch threads=1 k=10 blas_threshold=20 ms=2.1463 recall=1.0000
+RESULT deep method=faiss_flat mode=batch threads=1 k=10 blas_threshold=20 ms=1.7904 recall=1.0000
+RESULT glove method=faiss_flat mode=batch threads=1 k=10 blas_threshold=20 ms=1.8257 recall=1.0000
+RESULT gist method=faiss_flat mode=batch threads=1 k=10 blas_threshold=20 ms=12.0198 recall=1.0000
+RESULT fashion method=faiss_flat mode=batch threads=32 k=10 blas_threshold=20 ms=0.1371 recall=1.0000
+RESULT sift method=faiss_flat mode=batch threads=32 k=10 blas_threshold=20 ms=0.5013 recall=1.0000
+RESULT deep method=faiss_flat mode=batch threads=32 k=10 blas_threshold=20 ms=0.2837 recall=1.0000
+RESULT glove method=faiss_flat mode=batch threads=32 k=10 blas_threshold=20 ms=0.3701 recall=1.0000
+RESULT gist method=faiss_flat mode=batch threads=32 k=10 blas_threshold=20 ms=2.3921 recall=1.0000
+RESULT fashion method=faiss_flat mode=batch threads=32 k=10 blas_threshold=128000 ms=0.1273 recall=1.0000
+RESULT sift method=faiss_flat mode=batch threads=32 k=10 blas_threshold=128000 ms=0.4975 recall=1.0000
+RESULT deep method=faiss_flat mode=batch threads=32 k=10 blas_threshold=128000 ms=0.2906 recall=1.0000
+RESULT glove method=faiss_flat mode=batch threads=32 k=10 blas_threshold=128000 ms=0.3810 recall=1.0000
+RESULT gist method=faiss_flat mode=batch threads=32 k=10 blas_threshold=128000 ms=2.3234 recall=1.0000
+FAISSMAINDONE

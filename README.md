@@ -28,11 +28,20 @@ prefix lower bounds. Pruning tests carry rigorous floating-point error margins, 
 
 ## Which log feeds which result
 
-* **BLEST** (all tables and figures): `data/strict_main.log`, `strict_threads.log`, `strict_k.log`, `strict_B.log`,
-  `strict_ablation.log`, `strict_scale.log`, `strict_allknn.log` (rigorous margins, `STRICT=1`, the default).
-* **Baselines**: `data/exp_main.log`, `exp_all.log`, `exp_mlpack.log`, `exp_scale.log`, `exp_allknn.log`,
-  `fix4_allknn_pat.log`; cost model: `exp_costmodel.log`.
-* Other logs are development runs, kept for completeness.
+| Result in the paper | Log(s) in `data/` | Produced by |
+|---|---|---|
+| BLEST, all tables and figures (`STRICT=1`, the default) | `strict_main.log` (main table, 5 runs), `strict_threads.log`, `strict_k.log`, `strict_B.log`, `strict_ablation.log`, `strict_scale.log`, `strict_allknn.log` (3 runs; graphs 1 run) | `run_strict.sh` |
+| FAISS Flat, main table | `faiss_main.log` | `run_faiss_main.sh` |
+| PDX-BOND, main table | `bench_pdx_bond.log` | `cpp/pdx_bench.exe` |
+| Panorama, main table | `bench_baselines_panorama.log` | `panorama_bench.py` |
+| PAT, main table (best of `nc` 4/16, leaf 64) | `bench_baselines_all.log` | `cpp/pat_bench.exe` |
+| k-d tree, ball tree, Chiang | `bench_baselines_kd.log`, `bench_baselines_balltree.log`, `bench_baselines_chiang.log` | `kd_bench.exe`, `balltree_bench.py`, `chiang_bench.py` |
+| mlpack, main table (best of four) | `fix4_mlpack_check.log`, `exp_mlpack.log` | `mlpack_bench.py` |
+| Scaling (FAISS, PDX-BOND, PAT) | `exp_scale.log`, `fix_scale.log` | `run_scale.sh` |
+| k-NN graph: FAISS / PDX-BOND / PAT / mlpack | `exp_allknn.log` / `fix_allknn.log` / `fix4_allknn_pat.log` / `exp_mlpack.log` | `allknn_faiss.py`, `pdx_bench.exe`, `run_fix4.sh`, `mlpack_bench.py` |
+| Cost model and Gaussian twins | `exp_costmodel.log` | `cost_model.py`, `make_twins.py` |
+
+Other logs are development runs, kept for completeness; some contain superseded measurements.
 
 ## Reproducing
 
