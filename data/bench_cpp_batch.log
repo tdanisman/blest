@@ -1,0 +1,40 @@
+fashion N=60000 D=784 nq=1000 b=16 L=256 nodes=273 threads=32 layout=vertical
+  build 0.09 s | work 648 full-dist eq (1.08% of N)
+  trie 1 thread : 0.174 ms/query  recall 1.0000
+  trie 32 threads: 0.0203 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 9.382 ms/query
+  BATCH work 1852 full-dist eq/query (3.09% of N), 5 rounds
+  BATCH 1 thread : 0.0773 ms/query  recall 1.0000
+  BATCH 32 threads: 0.0137 ms/query  recall 1.0000
+gist N=1000000 D=960 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 2.05 s | work 26797 full-dist eq (2.68% of N)
+  trie 1 thread : 15.396 ms/query  recall 1.0000
+  trie 32 threads: 2.2822 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 180.114 ms/query
+  BATCH work 60101 full-dist eq/query (6.01% of N), 7 rounds
+  BATCH 1 thread : 2.6087 ms/query  recall 1.0000
+  BATCH 32 threads: 0.3194 ms/query  recall 1.0000
+sift N=1000000 D=128 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.67 s | work 58067 full-dist eq (5.81% of N)
+  trie 1 thread : 2.982 ms/query  recall 1.0000
+  trie 32 threads: 0.3690 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 25.249 ms/query
+  BATCH work 110276 full-dist eq/query (11.03% of N), 7 rounds
+  BATCH 1 thread : 0.8271 ms/query  recall 1.0000
+  BATCH 32 threads: 0.1051 ms/query  recall 1.0000
+deep N=1000000 D=96 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.62 s | work 157332 full-dist eq (15.73% of N)
+  trie 1 thread : 6.457 ms/query  recall 1.0000
+  trie 32 threads: 0.8530 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 18.508 ms/query
+  BATCH work 285292 full-dist eq/query (28.53% of N), 7 rounds
+  BATCH 1 thread : 1.4098 ms/query  recall 1.0000
+  BATCH 32 threads: 0.1675 ms/query  recall 1.0000
+glove N=1000000 D=100 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.62 s | work 521398 full-dist eq (52.14% of N)
+  trie 1 thread : 24.310 ms/query  recall 1.0000
+  trie 32 threads: 4.6513 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 22.524 ms/query
+  BATCH work 704367 full-dist eq/query (70.44% of N), 7 rounds
+  BATCH 1 thread : 2.7139 ms/query  recall 1.0000
+  BATCH 32 threads: 0.3001 ms/query  recall 1.0000

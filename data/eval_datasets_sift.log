@@ -1,0 +1,8 @@
+﻿
+=== sift: N=1,000,000 D=128 
+intrinsic dim rho=13.5   PCA variance top16=70.3% top32=82.7% top64=93.5%
+FAISS IndexFlatL2: 1.85 ms/q batched, 17.08 ms/q one by one
+         flat PCA cascade 8->..->128  build       -  cost     100,010 (10.00% of N)  median      88,543  recall 1.000     66.1 ms/q
+                PCA trie b=4 leaf=64  build      1s  cost      42,382 ( 4.24% of N)  median      41,740  recall 1.000    120.4 ms/q
+              PCA trie b=16 leaf=256  build      0s  cost      42,952 ( 4.30% of N)  median      41,436  recall 1.000     49.8 ms/q
+   PCA-16 M-tree (+16-d leaf filter)  build     58s  cost      95,881 ( 9.59% of N)  median      82,580  recall 1.000    194.9 ms/q

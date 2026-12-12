@@ -1,0 +1,19 @@
+﻿                                      method  cost mean     median  recall    ms/q
+             flat cascade 8->16->32->64->128    100,010     88,543   1.000    63.4
+                flat cascade 16->32->64->128    136,373    131,739   1.000    59.8
+                    flat cascade 32->64->128    251,478    250,848   1.000    90.3
+                            flat cascade 128  1,000,000  1,000,000   1.000   317.9
+                           PCA-16 tree alone     95,881     82,580   1.000   191.9
+     PCA-16 tree, oracle seed (certify only)     93,775     80,876   1.000     0.0
+two-phase K=1000 nprobe=1 (find 1,489 + certify 94,834)     96,324     83,358   1.000   297.0
+                                               phase-1 recall of true 10-NN: 0.361
+two-phase K=1000 nprobe=3 (find 2,233 + certify 94,292)     96,526     83,799   1.000   296.9
+                                               phase-1 recall of true 10-NN: 0.654
+two-phase K=1000 nprobe=10 (find 4,334 + certify 93,947)     98,281     84,647   1.000   298.1
+                                               phase-1 recall of true 10-NN: 0.888
+two-phase K=4000 nprobe=1 (find 4,194 + certify 94,938)     99,132     85,878   1.000   303.4
+                                               phase-1 recall of true 10-NN: 0.286
+two-phase K=4000 nprobe=3 (find 4,442 + certify 94,462)     98,904     85,910   1.000   300.2
+                                               phase-1 recall of true 10-NN: 0.549
+two-phase K=4000 nprobe=10 (find 5,185 + certify 94,099)     99,284     86,160   1.000   307.4
+                                               phase-1 recall of true 10-NN: 0.778

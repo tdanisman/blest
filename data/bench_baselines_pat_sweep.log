@@ -1,0 +1,12 @@
+RESULT sift method=PAT nc=2 leaf=16 nodes=131071 depth=16 build=23.81s k=10 nq=300 threads=1 ms=10.0957 recall=1.0000 workpct=14.077 | threads=32 ms=1.4967 recall=1.0000
+RESULT sift method=PAT nc=2 leaf=64 nodes=32767 depth=14 build=19.15s k=10 nq=300 threads=1 ms=8.6831 recall=1.0000 workpct=9.195 | threads=32 ms=1.4173 recall=1.0000
+RESULT sift method=PAT nc=2 leaf=256 nodes=8191 depth=12 build=14.58s k=10 nq=300 threads=1 ms=7.7818 recall=1.0000 workpct=8.176 | threads=32 ms=1.3631 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=16 nodes=87381 depth=8 build=11.72s k=10 nq=300 threads=1 ms=6.9469 recall=1.0000 workpct=8.941 | threads=32 ms=1.0409 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=9.39s k=10 nq=300 threads=1 ms=6.3016 recall=1.0000 workpct=6.753 | threads=32 ms=1.0538 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=256 nodes=5461 depth=6 build=7.14s k=10 nq=300 threads=1 ms=6.2716 recall=1.0000 workpct=6.457 | threads=32 ms=1.1077 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=16 nodes=102985 depth=6 build=8.95s k=10 nq=300 threads=1 ms=6.2607 recall=1.0000 workpct=8.164 | threads=32 ms=0.9288 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=64 nodes=21065 depth=5 build=6.64s k=10 nq=300 threads=1 ms=5.4742 recall=1.0000 workpct=5.862 | threads=32 ms=0.9011 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=256 nodes=4681 depth=4 build=4.39s k=10 nq=300 threads=1 ms=5.5414 recall=1.0000 workpct=5.648 | threads=32 ms=0.9421 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=16 nodes=69905 depth=4 build=6.15s k=10 nq=300 threads=1 ms=5.6476 recall=1.0000 workpct=6.900 | threads=32 ms=0.8175 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.14s k=10 nq=300 threads=1 ms=5.2528 recall=1.0000 workpct=5.742 | threads=32 ms=0.8804 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=256 nodes=4369 depth=3 build=3.83s k=10 nq=300 threads=1 ms=5.5369 recall=1.0000 workpct=5.533 | threads=32 ms=0.9177 recall=1.0000

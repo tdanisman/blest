@@ -1,0 +1,5 @@
+RESULT fashion method=kdtree leaf=32 build=0.17s nq=200 threads=1 ms=7.5198 recall=1.0000 | threads=32 ms=0.8667 recall=1.0000
+RESULT sift method=kdtree leaf=32 build=0.77s nq=200 threads=1 ms=80.3133 recall=1.0000 | threads=32 ms=7.6135 recall=1.0000
+RESULT deep method=kdtree leaf=32 build=0.61s nq=200 threads=1 ms=121.6772 recall=1.0000 | threads=32 ms=9.9913 recall=1.0000
+RESULT glove method=kdtree leaf=32 build=0.60s nq=200 threads=1 ms=143.5925 recall=1.0000 | threads=32 ms=11.9059 recall=1.0000
+RESULT gist method=kdtree leaf=32 build=3.86s nq=200 threads=1 ms=532.4515 recall=1.0000 | threads=32 ms=63.7698 recall=1.0000

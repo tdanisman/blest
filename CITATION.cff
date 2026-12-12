@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BLEST: Batched Leaf-sharing Exact Search over a PCA Trie"
+authors:
+  - family-names: "Danışman"
+    given-names: "Taner"
+    orcid: "https://orcid.org/0000-0002-3607-4058"
+    affiliation: "Akdeniz University"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/tdanisman/blest"
+keywords: ["exact nearest neighbour search", "k-NN graph", "PCA", "batched queries"]

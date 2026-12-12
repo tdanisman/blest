@@ -1,0 +1,10 @@
+RESULT fashion method=PAT nc=4 leaf=64 nodes=1365 depth=5 build=2.86s k=10 nq=1000 threads=1 ms=0.2393 recall=1.0000 workpct=1.537 | threads=32 ms=0.0156 recall=1.0000
+RESULT fashion method=PAT nc=16 leaf=64 nodes=1297 depth=3 build=1.79s k=10 nq=1000 threads=1 ms=0.2437 recall=1.0000 workpct=1.350 | threads=32 ms=0.0149 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=9.49s k=10 nq=1000 threads=1 ms=5.9924 recall=1.0000 workpct=6.623 | threads=32 ms=0.9471 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.11s k=10 nq=1000 threads=1 ms=5.1528 recall=1.0000 workpct=5.650 | threads=32 ms=0.8040 recall=1.0000
+RESULT deep method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=7.53s k=10 nq=1000 threads=1 ms=11.2313 recall=1.0000 workpct=17.124 | threads=32 ms=1.6132 recall=1.0000
+RESULT deep method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=4.92s k=10 nq=1000 threads=1 ms=10.6714 recall=1.0000 workpct=16.221 | threads=32 ms=1.5251 recall=1.0000
+RESULT glove method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=7.78s k=10 nq=1000 threads=1 ms=23.0051 recall=1.0000 workpct=48.401 | threads=32 ms=4.1642 recall=1.0000
+RESULT glove method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=5.09s k=10 nq=1000 threads=1 ms=23.1910 recall=1.0000 workpct=48.664 | threads=32 ms=4.1338 recall=1.0000
+RESULT gist method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=59.64s k=10 nq=1000 threads=1 ms=27.5275 recall=1.0000 workpct=4.307 | threads=32 ms=3.3831 recall=1.0000
+RESULT gist method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=37.74s k=10 nq=1000 threads=1 ms=25.4842 recall=1.0000 workpct=3.887 | threads=32 ms=3.2733 recall=1.0000

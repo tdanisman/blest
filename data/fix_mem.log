@@ -1,0 +1,13 @@
+fashion N=60000 D=784 nq=1000 k=10 b=16 L=256 M=16 nodes=273 leaves=256 threads=32 tail=0 nobox=0 B=1000 build=0.12s
+sift N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.76s
+deep N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.70s
+glove N=1000000 D=100 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.68s
+gist N=1000000 D=960 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.42s
+deep1m N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.67s
+deep2m N=2000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.51s
+deep5m N=5000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=3.98s
+deep10m N=9990000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=8.95s
+bigann1m N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.72s
+bigann2m N=2000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.65s
+bigann5m N=5000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=4.48s
+bigann10m N=10000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=10.07s

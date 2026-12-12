@@ -1,0 +1,15 @@
+﻿  pivots   p             bounds  dist/query  % of N  cost eq.  recall
+  random  16       exact+pivots     398,236   39.8%   465,316   1.000
+  random  16   exact+box+pivots      83,988    8.4%   197,123   1.000
+  random  32       exact+pivots     398,434   39.8%   533,763   1.000
+  random  32   exact+box+pivots      83,899    8.4%   253,646   1.000
+     fft  16       exact+pivots     411,808   41.2%   479,597   1.000
+     fft  16   exact+box+pivots      84,252    8.4%   197,043   1.000
+     fft  32       exact+pivots     404,010   40.4%   539,249   1.000
+     fft  32   exact+box+pivots      83,911    8.4%   253,071   1.000
+     pca  16       exact+pivots     360,209   36.0%   421,198   1.000
+     pca  16   exact+box+pivots      84,662    8.5%   197,944   1.000
+     pca  32       exact+pivots     360,078   36.0%   482,056   1.000
+     pca  32   exact+box+pivots      84,504    8.5%   254,419   1.000
+       -   0         A standard     451,452   45.1%   451,452
+       -   0        D exact+box      84,772    8.5%   141,431

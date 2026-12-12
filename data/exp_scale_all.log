@@ -1,0 +1,113 @@
+deep1m: N=1000000 D=96 written
+deep2m: N=2000000 D=96 written
+deep5m: N=5000000 D=96 written
+deep10m: N=9990000 D=96 written
+bigann1m: N=1000000 D=128 written
+bigann2m: N=2000000 D=128 written
+bigann5m: N=5000000 D=128 written
+bigann10m: N=10000000 D=128 written
+deep1m N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.66s
+RESULT deep1m mode=single threads=1 min=6.4711 mean=6.5048 sd=0.0331 recall=1.0000 work=157332 workpct=15.733
+RESULT deep1m mode=single threads=32 min=0.8439 mean=0.8538 sd=0.0117 recall=1.0000
+RESULT deep1m mode=batch threads=1 min=1.4174 mean=1.4331 sd=0.0153 recall=1.0000 work=282837 workpct=28.284 rounds=7
+RESULT deep1m mode=batch threads=32 min=0.1714 mean=0.1785 sd=0.0084 recall=1.0000 work=285294 workpct=28.529 rounds=7
+deep2m N=2000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.45s
+RESULT deep2m mode=single threads=1 min=19.3523 mean=19.3992 sd=0.0416 recall=1.0000 work=274250 workpct=13.712
+RESULT deep2m mode=single threads=32 min=1.9886 mean=1.9933 sd=0.0052 recall=1.0000
+RESULT deep2m mode=batch threads=1 min=6.0611 mean=6.1122 sd=0.0738 recall=1.0000 work=495339 workpct=24.767 rounds=9
+RESULT deep2m mode=batch threads=32 min=1.0473 mean=1.1003 sd=0.0662 recall=1.0000 work=497976 workpct=24.899 rounds=9
+deep5m N=5000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=3.90s
+RESULT deep5m mode=single threads=1 min=32.8375 mean=32.8912 sd=0.0470 recall=1.0000 work=631680 workpct=12.634
+RESULT deep5m mode=single threads=32 min=4.8036 mean=4.8116 sd=0.0134 recall=1.0000
+RESULT deep5m mode=batch threads=1 min=8.4517 mean=8.5694 sd=0.1255 recall=1.0000 work=1132375 workpct=22.648 rounds=9
+RESULT deep5m mode=batch threads=32 min=1.2446 mean=1.2792 sd=0.0416 recall=1.0000 work=1137523 workpct=22.750 rounds=9
+deep10m N=9990000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=8.68s
+RESULT deep10m mode=single threads=1 min=54.6089 mean=54.6410 sd=0.0464 recall=1.0000 work=1195086 workpct=11.963
+RESULT deep10m mode=single threads=32 min=10.3989 mean=10.4067 sd=0.0092 recall=1.0000
+RESULT deep10m mode=batch threads=1 min=12.6891 mean=12.7606 sd=0.0916 recall=1.0000 work=2164987 workpct=21.672 rounds=9
+RESULT deep10m mode=batch threads=32 min=1.6568 mean=1.6708 sd=0.0179 recall=1.0000 work=2173474 workpct=21.756 rounds=9
+bigann1m N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.72s
+RESULT bigann1m mode=single threads=1 min=3.4938 mean=3.5104 sd=0.0166 recall=1.0000 work=83143 workpct=8.314
+RESULT bigann1m mode=single threads=32 min=0.4104 mean=0.4138 sd=0.0032 recall=1.0000
+RESULT bigann1m mode=batch threads=1 min=1.1211 mean=1.1283 sd=0.0076 recall=1.0000 work=160211 workpct=16.021 rounds=7
+RESULT bigann1m mode=batch threads=32 min=0.1429 mean=0.1483 sd=0.0046 recall=1.0000 work=161539 workpct=16.154 rounds=7
+bigann2m N=2000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.68s
+RESULT bigann2m mode=single threads=1 min=11.2800 mean=11.3021 sd=0.0366 recall=1.0000 work=134785 workpct=6.739
+RESULT bigann2m mode=single threads=32 min=1.0441 mean=1.0612 sd=0.0270 recall=1.0000
+RESULT bigann2m mode=batch threads=1 min=5.0231 mean=5.0706 sd=0.0637 recall=1.0000 work=260888 workpct=13.044 rounds=9
+RESULT bigann2m mode=batch threads=32 min=0.8039 mean=0.8639 sd=0.0785 recall=1.0000 work=262275 workpct=13.114 rounds=9
+bigann5m N=5000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=4.47s
+RESULT bigann5m mode=single threads=1 min=18.4656 mean=18.4987 sd=0.0491 recall=1.0000 work=307756 workpct=6.155
+RESULT bigann5m mode=single threads=32 min=2.6082 mean=2.6217 sd=0.0151 recall=1.0000
+RESULT bigann5m mode=batch threads=1 min=6.6797 mean=6.7372 sd=0.0505 recall=1.0000 work=590978 workpct=11.820 rounds=9
+RESULT bigann5m mode=batch threads=32 min=1.0043 mean=1.0503 sd=0.0736 recall=1.0000 work=593176 workpct=11.864 rounds=9
+bigann10m N=10000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=9.96s
+RESULT bigann10m mode=single threads=1 min=29.7636 mean=29.7967 sd=0.0346 recall=1.0000 work=578980 workpct=5.790
+RESULT bigann10m mode=single threads=32 min=6.1176 mean=6.1369 sd=0.0240 recall=1.0000
+RESULT bigann10m mode=batch threads=1 min=9.8762 mean=9.9064 sd=0.0376 recall=1.0000 work=1124233 workpct=11.242 rounds=9
+RESULT bigann10m mode=batch threads=32 min=1.2944 mean=1.3099 sd=0.0204 recall=1.0000 work=1127293 workpct=11.273 rounds=9
+deep1m N=1000000 D=96 nq=1000 k=100 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.65s
+RESULT deep1m mode=batch threads=1 min=1.8376 mean=1.8436 sd=0.0071 recall=1.0000 work=345708 workpct=34.571 rounds=7
+RESULT deep1m mode=batch threads=32 min=0.2201 mean=0.2239 sd=0.0037 recall=1.0000 work=350663 workpct=35.066 rounds=7
+deep2m N=2000000 D=96 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.46s
+RESULT deep2m mode=batch threads=1 min=7.0339 mean=7.0855 sd=0.0635 recall=1.0000 work=613886 workpct=30.694 rounds=9
+RESULT deep2m mode=batch threads=32 min=1.1485 mean=1.1937 sd=0.0415 recall=1.0000 work=619388 workpct=30.969 rounds=9
+deep5m N=5000000 D=96 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=4.02s
+RESULT deep5m mode=batch threads=1 min=10.1829 mean=10.1958 sd=0.0145 recall=1.0000 work=1376485 workpct=27.530 rounds=9
+RESULT deep5m mode=batch threads=32 min=1.3846 mean=1.4065 sd=0.0291 recall=1.0000 work=1387027 workpct=27.741 rounds=9
+deep10m N=9990000 D=96 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=8.78s
+RESULT deep10m mode=batch threads=1 min=15.3685 mean=15.4372 sd=0.0830 recall=1.0000 work=2598149 workpct=26.007 rounds=9
+RESULT deep10m mode=batch threads=32 min=1.8833 mean=1.9204 sd=0.0348 recall=1.0000 work=2615323 workpct=26.179 rounds=9
+bigann1m N=1000000 D=128 nq=1000 k=100 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.73s
+RESULT bigann1m mode=batch threads=1 min=1.5231 mean=1.5358 sd=0.0137 recall=1.0000 work=199574 workpct=19.957 rounds=7
+RESULT bigann1m mode=batch threads=32 min=0.1937 mean=0.2004 sd=0.0059 recall=1.0000 work=203601 workpct=20.360 rounds=7
+bigann2m N=2000000 D=128 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=1.64s
+RESULT bigann2m mode=batch threads=1 min=6.1369 mean=6.1682 sd=0.0461 recall=1.0000 work=334725 workpct=16.736 rounds=9
+RESULT bigann2m mode=batch threads=32 min=0.9792 mean=1.0416 sd=0.0896 recall=1.0000 work=339006 workpct=16.950 rounds=9
+bigann5m N=5000000 D=128 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=4.36s
+RESULT bigann5m mode=batch threads=1 min=8.3483 mean=8.3723 sd=0.0373 recall=1.0000 work=741991 workpct=14.840 rounds=9
+RESULT bigann5m mode=batch threads=32 min=1.1978 mean=1.2148 sd=0.0291 recall=1.0000 work=748893 workpct=14.978 rounds=9
+bigann10m N=10000000 D=128 nq=1000 k=100 b=16 L=256 M=16 nodes=69905 leaves=65536 threads=32 tail=0 nobox=0 B=1000 build=10.02s
+RESULT bigann10m mode=batch threads=1 min=12.2852 mean=12.3192 sd=0.0371 recall=1.0000 work=1394462 workpct=13.945 rounds=9
+RESULT bigann10m mode=batch threads=32 min=1.5946 mean=1.6288 sd=0.0306 recall=1.0000 work=1404437 workpct=14.044 rounds=9
+RESULT deep1m method=faiss_flat mode=batch threads=1 k=10 ms=1.7662
+RESULT deep2m method=faiss_flat mode=batch threads=1 k=10 ms=3.5231
+RESULT deep5m method=faiss_flat mode=batch threads=1 k=10 ms=8.8933
+RESULT deep10m method=faiss_flat mode=batch threads=1 k=10 ms=17.7445
+RESULT bigann1m method=faiss_flat mode=batch threads=1 k=10 ms=2.1457
+RESULT bigann2m method=faiss_flat mode=batch threads=1 k=10 ms=4.2611
+RESULT bigann5m method=faiss_flat mode=batch threads=1 k=10 ms=10.7487
+RESULT bigann10m method=faiss_flat mode=batch threads=1 k=10 ms=21.5064
+RESULT deep1m method=faiss_flat mode=batch threads=32 k=10 ms=0.2856
+RESULT deep2m method=faiss_flat mode=batch threads=32 k=10 ms=0.5747
+RESULT deep5m method=faiss_flat mode=batch threads=32 k=10 ms=1.6363
+RESULT deep10m method=faiss_flat mode=batch threads=32 k=10 ms=3.2520
+RESULT bigann1m method=faiss_flat mode=batch threads=32 k=10 ms=0.5362
+RESULT bigann2m method=faiss_flat mode=batch threads=32 k=10 ms=1.0676
+RESULT bigann5m method=faiss_flat mode=batch threads=32 k=10 ms=2.7119
+RESULT bigann10m method=faiss_flat mode=batch threads=32 k=10 ms=5.5404
+deep1m: ivf 2000 lists
+deep2m: ivf 2829 lists
+deep5m: ivf 8945 lists
+deep10m: ivf 12643 lists
+bigann1m: ivf 2000 lists
+bigann2m: ivf 2829 lists
+bigann5m: ivf 8945 lists
+bigann10m: ivf 12650 lists
+deep1m PDX-BOND ivf order=0 groups=2000: 1 thread 5.961 ms/q (recall 1.0000) | 32 threads 0.6407 ms/q (recall 1.0000)
+deep2m PDX-BOND ivf order=0 groups=2829: 1 thread 11.477 ms/q (recall 1.0000) | 32 threads 1.5486 ms/q (recall 1.0000)
+deep5m PDX-BOND ivf order=0 groups=8945: 1 thread 27.863 ms/q (recall 1.0000) | 32 threads 4.1551 ms/q (recall 1.0000)
+deep10m PDX-BOND ivf order=0 groups=12643: 1 thread 52.967 ms/q (recall 1.0000) | 32 threads 8.2639 ms/q (recall 1.0000)
+bigann1m PDX-BOND ivf order=0 groups=2000: 1 thread 4.764 ms/q (recall 1.0000) | 32 threads 0.3926 ms/q (recall 1.0000)
+bigann2m PDX-BOND ivf order=0 groups=2829: 1 thread 9.211 ms/q (recall 1.0000) | 32 threads 0.9838 ms/q (recall 1.0000)
+bigann5m PDX-BOND ivf order=0 groups=8945: 1 thread 22.744 ms/q (recall 1.0000) | 32 threads 2.8664 ms/q (recall 1.0000)
+bigann10m PDX-BOND ivf order=0 groups=12650: 1 thread 43.174 ms/q (recall 1.0000) | 32 threads 5.8349 ms/q (recall 1.0000)
+RESULT deep1m method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=4.98s k=10 nq=300 threads=1 ms=11.0056 recall=1.0000 workpct=16.649 | threads=32 ms=1.6480 recall=1.0000
+RESULT deep2m method=PAT nc=16 leaf=64 nodes=37137 depth=4 build=7.27s k=10 nq=300 threads=1 ms=20.2507 recall=1.0000 workpct=14.980 | threads=32 ms=3.4635 recall=1.0000
+RESULT deep5m method=PAT nc=16 leaf=64 nodes=200977 depth=5 build=24.50s k=10 nq=300 threads=1 ms=47.8134 recall=1.0000 workpct=14.457 | threads=32 ms=8.6384 recall=1.0000
+RESULT deep10m method=PAT nc=16 leaf=64 nodes=266513 depth=5 build=51.94s k=10 nq=300 threads=1 ms=86.2485 recall=1.0000 workpct=12.413 | threads=32 ms=16.2288 recall=1.0000
+RESULT bigann1m method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.07s k=10 nq=300 threads=1 ms=7.7026 recall=1.0000 workpct=8.404 | threads=32 ms=1.2735 recall=1.0000
+RESULT bigann2m method=PAT nc=16 leaf=64 nodes=37137 depth=4 build=9.10s k=10 nq=300 threads=1 ms=13.7205 recall=1.0000 workpct=7.326 | threads=32 ms=2.4633 recall=1.0000
+RESULT bigann5m method=PAT nc=16 leaf=64 nodes=200977 depth=5 build=31.05s k=10 nq=300 threads=1 ms=31.0829 recall=1.0000 workpct=7.035 | threads=32 ms=5.5672 recall=1.0000
+RESULT bigann10m method=PAT nc=16 leaf=64 nodes=266513 depth=5 build=65.70s k=10 nq=300 threads=1 ms=55.2701 recall=1.0000 workpct=5.757 | threads=32 ms=9.7353 recall=1.0000
+ALLDONE

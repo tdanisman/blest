@@ -1,0 +1,5 @@
+RESULT fashion method=balltree leaf=40 build=2.6s nq=100 threads=1 ms=22.283 recall=1.0000
+RESULT sift method=balltree leaf=40 build=18.5s nq=100 threads=1 ms=128.647 recall=1.0000
+RESULT deep method=balltree leaf=40 build=11.8s nq=100 threads=1 ms=163.769 recall=1.0000
+RESULT glove method=balltree leaf=40 build=11.5s nq=100 threads=1 ms=167.733 recall=1.0000
+RESULT gist method=balltree leaf=40 build=144.3s nq=100 threads=1 ms=733.896 recall=1.0000

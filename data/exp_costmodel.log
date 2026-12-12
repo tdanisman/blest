@@ -1,0 +1,5 @@
+COST fashion N=60000 D=784 rho=8.5 model_work=1.93% real_work=1.45% model_rk/true_rk=1.525 twin_work=1.81% model_on_twin_queries=1.82% rho_twin=9.9
+COST sift N=1000000 D=128 rho=13.5 model_work=10.08% real_work=8.48% model_rk/true_rk=1.293 twin_work=9.74% model_on_twin_queries=9.85% rho_twin=10.3
+COST deep N=1000000 D=96 rho=65.0 model_work=26.85% real_work=14.37% model_rk/true_rk=1.351 twin_work=24.97% model_on_twin_queries=25.15% rho_twin=45.9
+COST glove N=1000000 D=100 rho=110.7 model_work=61.29% real_work=52.62% model_rk/true_rk=1.056 twin_work=60.82% model_on_twin_queries=60.99% rho_twin=87.6
+COST gist N=1000000 D=960 rho=9.9 model_work=3.04% real_work=2.33% model_rk/true_rk=1.180 twin_work=2.99% model_on_twin_queries=3.05% rho_twin=21.9

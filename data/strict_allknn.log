@@ -1,0 +1,16 @@
+STRICT 1 rho=1.0000963 boxs=0.9999502 boxb=0.9999979
+MEM after_build_data_freed working_set_MB=201.1 peak_MB=380.6
+fashion N=60000 D=784 nq=1000 k=9 b=16 L=256 M=16 nodes=257 leaves=240 threads=32 tail=0 nobox=0 B=1000 build=0.11s
+RESULT fashion mode=allknn threads=32 n=60000 k=9 B=16384 seconds=0.45 ms_per_point=0.00758 recall=1.0000 work=1810 workpct=3.017
+STRICT 1 rho=1.0000181 boxs=0.9999893 boxb=0.9999979
+MEM after_build_data_freed working_set_MB=669.7 peak_MB=1168.9
+sift N=1000000 D=128 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.72s
+RESULT sift mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=80.05 ms_per_point=0.08005 recall=1.0000 work=102893 workpct=10.289
+STRICT 1 rho=1.0000143 boxs=0.9999912 boxb=0.9999979
+MEM after_build_data_freed working_set_MB=547.6 peak_MB=924.9
+deep N=1000000 D=96 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.66s
+RESULT deep mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=162.52 ms_per_point=0.16252 recall=1.0000 work=292560 workpct=29.256
+STRICT 1 rho=1.0001174 boxs=0.9999397 boxb=0.9999979
+MEM after_build_data_freed working_set_MB=3872.7 peak_MB=7542.6
+gist N=1000000 D=960 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.52s
+RESULT gist mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=220.36 ms_per_point=0.22036 recall=1.0000 work=56474 workpct=5.647

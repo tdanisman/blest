@@ -1,0 +1,30 @@
+fashion N=60000 D=784 nq=1000 k=1 b=16 L=256 M=16 nodes=273 leaves=256 threads=32 tail=0 nobox=0 B=1000 build=0.11s
+RESULT fashion mode=single threads=1 min=0.0852 mean=0.0870 sd=0.0022 recall=1.0000 work=402 workpct=0.669
+RESULT fashion mode=single threads=32 min=0.0077 mean=0.0086 sd=0.0014 recall=1.0000
+RESULT fashion mode=batch threads=1 min=0.0479 mean=0.0485 sd=0.0006 recall=1.0000 work=985 workpct=1.642 rounds=5
+RESULT fashion mode=batch threads=32 min=0.0080 mean=0.0093 sd=0.0016 recall=1.0000 work=1019 workpct=1.699 rounds=5
+cannot open data/bin/fashion_gt100.f32
+sift N=1000000 D=128 nq=1000 k=1 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.71s
+RESULT sift mode=single threads=1 min=1.9921 mean=1.9966 sd=0.0050 recall=1.0000 work=45993 workpct=4.599
+RESULT sift mode=single threads=32 min=0.2336 mean=0.2430 sd=0.0145 recall=1.0000
+RESULT sift mode=batch threads=1 min=0.6413 mean=0.6477 sd=0.0066 recall=1.0000 work=86842 workpct=8.684 rounds=7
+RESULT sift mode=batch threads=32 min=0.0899 mean=0.0925 sd=0.0034 recall=1.0000 work=87462 workpct=8.746 rounds=7
+cannot open data/bin/sift_gt100.f32
+deep N=1000000 D=96 nq=1000 k=1 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.66s
+RESULT deep mode=single threads=1 min=4.6338 mean=4.6598 sd=0.0351 recall=1.0000 work=128621 workpct=12.862
+RESULT deep mode=single threads=32 min=0.5685 mean=0.5879 sd=0.0193 recall=1.0000
+RESULT deep mode=batch threads=1 min=1.1710 mean=1.1819 sd=0.0137 recall=1.0000 work=236069 workpct=23.607 rounds=7
+RESULT deep mode=batch threads=32 min=0.1437 mean=0.1488 sd=0.0067 recall=1.0000 work=237179 workpct=23.718 rounds=7
+cannot open data/bin/deep_gt100.f32
+glove N=1000000 D=100 nq=1000 k=1 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.65s
+RESULT glove mode=single threads=1 min=20.8606 mean=21.0652 sd=0.2303 recall=1.0000 work=419487 workpct=41.949
+RESULT glove mode=single threads=32 min=3.6895 mean=3.7060 sd=0.0225 recall=1.0000
+RESULT glove mode=batch threads=1 min=2.4095 mean=2.4167 sd=0.0065 recall=1.0000 work=584314 workpct=58.431 rounds=7
+RESULT glove mode=batch threads=32 min=0.2630 mean=0.2706 sd=0.0128 recall=1.0000 work=593743 workpct=59.374 rounds=7
+cannot open data/bin/glove_gt100.f32
+gist N=1000000 D=960 nq=1000 k=1 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.44s
+RESULT gist mode=single threads=1 min=11.6306 mean=11.6532 sd=0.0275 recall=1.0000 work=20777 workpct=2.078
+RESULT gist mode=single threads=32 min=1.6425 mean=1.6749 sd=0.0390 recall=1.0000
+RESULT gist mode=batch threads=1 min=2.1487 mean=2.1633 sd=0.0249 recall=1.0000 work=44327 workpct=4.433 rounds=7
+RESULT gist mode=batch threads=32 min=0.2499 mean=0.2544 sd=0.0039 recall=1.0000 work=44804 workpct=4.480 rounds=7
+cannot open data/bin/gist_gt100.f32

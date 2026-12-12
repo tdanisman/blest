@@ -1,0 +1,24 @@
+fashion_selfq written (20000 queries)
+sift_selfq written (20000 queries)
+deep_selfq written (20000 queries)
+gist_selfq written (20000 queries)
+RESULT fashion method=faiss_flat mode=allknn threads=32 n_timed=20000 ms_per_point=0.14274 extrapolated_total_s=8.6
+RESULT sift method=faiss_flat mode=allknn threads=32 n_timed=20000 ms_per_point=0.24042 extrapolated_total_s=240.4
+RESULT deep method=faiss_flat mode=allknn threads=32 n_timed=20000 ms_per_point=0.19628 extrapolated_total_s=196.3
+RESULT gist method=faiss_flat mode=allknn threads=32 n_timed=20000 ms_per_point=2.73787 extrapolated_total_s=2737.9
+fashion N=60000 D=784 nq=1000 k=9 b=16 L=256 M=16 nodes=273 leaves=256 threads=32 tail=0 nobox=0 B=1000 build=0.11s
+RESULT fashion mode=allknn threads=32 n=60000 k=9 B=16384 seconds=0.46 ms_per_point=0.00768 recall=1.0000 work=1801 workpct=3.001
+sift N=1000000 D=128 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.72s
+RESULT sift mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=79.64 ms_per_point=0.07964 recall=1.0000 work=102884 workpct=10.288
+deep N=1000000 D=96 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.65s
+RESULT deep mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=161.64 ms_per_point=0.16164 recall=1.0000 work=292550 workpct=29.255
+gist N=1000000 D=960 nq=1000 k=9 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.38s
+RESULT gist mode=allknn threads=32 n=1000000 k=9 B=16384 seconds=220.91 ms_per_point=0.22091 recall=1.0000 work=56431 workpct=5.643
+fashion PDX-BOND ivf order=0 groups=245: 1 thread 0.336 ms/q (recall 1.0000) | 32 threads 0.0284 ms/q (recall 1.0000)
+sift PDX-BOND ivf order=0 groups=2000: 1 thread 4.596 ms/q (recall 1.0000) | 32 threads 0.3983 ms/q (recall 1.0000)
+deep PDX-BOND ivf order=0 groups=2000: 1 thread 6.288 ms/q (recall 1.0000) | 32 threads 0.6666 ms/q (recall 1.0000)
+gist PDX-BOND ivf order=0 groups=2000: 1 thread 14.043 ms/q (recall 1.0000) | 32 threads 2.4515 ms/q (recall 1.0000)
+RESULT fashion method=PAT nc=16 leaf=64 nodes=1297 depth=3 build=1.96s k=10 nq=1000 threads=1 ms=0.2777 recall=1.0000 workpct=1.350 | threads=32 ms=0.0232 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.26s k=10 nq=1000 threads=1 ms=5.5510 recall=1.0000 workpct=5.650 | threads=32 ms=0.8336 recall=1.0000
+RESULT deep method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=5.04s k=10 nq=1000 threads=1 ms=11.5199 recall=1.0000 workpct=16.221 | threads=32 ms=1.6276 recall=1.0000
+RESULT gist method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=43.46s k=10 nq=1000 threads=1 ms=28.2810 recall=1.0000 workpct=3.887 | threads=32 ms=3.4044 recall=1.0000

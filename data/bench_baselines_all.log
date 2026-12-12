@@ -1,0 +1,83 @@
+RESULT sift method=PAT nc=2 leaf=16 nodes=131071 depth=16 build=23.81s k=10 nq=300 threads=1 ms=10.0957 recall=1.0000 workpct=14.077 | threads=32 ms=1.4967 recall=1.0000
+RESULT sift method=PAT nc=2 leaf=64 nodes=32767 depth=14 build=19.15s k=10 nq=300 threads=1 ms=8.6831 recall=1.0000 workpct=9.195 | threads=32 ms=1.4173 recall=1.0000
+RESULT sift method=PAT nc=2 leaf=256 nodes=8191 depth=12 build=14.58s k=10 nq=300 threads=1 ms=7.7818 recall=1.0000 workpct=8.176 | threads=32 ms=1.3631 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=16 nodes=87381 depth=8 build=11.72s k=10 nq=300 threads=1 ms=6.9469 recall=1.0000 workpct=8.941 | threads=32 ms=1.0409 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=9.39s k=10 nq=300 threads=1 ms=6.3016 recall=1.0000 workpct=6.753 | threads=32 ms=1.0538 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=256 nodes=5461 depth=6 build=7.14s k=10 nq=300 threads=1 ms=6.2716 recall=1.0000 workpct=6.457 | threads=32 ms=1.1077 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=16 nodes=102985 depth=6 build=8.95s k=10 nq=300 threads=1 ms=6.2607 recall=1.0000 workpct=8.164 | threads=32 ms=0.9288 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=64 nodes=21065 depth=5 build=6.64s k=10 nq=300 threads=1 ms=5.4742 recall=1.0000 workpct=5.862 | threads=32 ms=0.9011 recall=1.0000
+RESULT sift method=PAT nc=8 leaf=256 nodes=4681 depth=4 build=4.39s k=10 nq=300 threads=1 ms=5.5414 recall=1.0000 workpct=5.648 | threads=32 ms=0.9421 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=16 nodes=69905 depth=4 build=6.15s k=10 nq=300 threads=1 ms=5.6476 recall=1.0000 workpct=6.900 | threads=32 ms=0.8175 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.14s k=10 nq=300 threads=1 ms=5.2528 recall=1.0000 workpct=5.742 | threads=32 ms=0.8804 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=256 nodes=4369 depth=3 build=3.83s k=10 nq=300 threads=1 ms=5.5369 recall=1.0000 workpct=5.533 | threads=32 ms=0.9177 recall=1.0000
+RESULT fashion method=PAT nc=4 leaf=64 nodes=1365 depth=5 build=2.86s k=10 nq=1000 threads=1 ms=0.2393 recall=1.0000 workpct=1.537 | threads=32 ms=0.0156 recall=1.0000
+RESULT fashion method=PAT nc=16 leaf=64 nodes=1297 depth=3 build=1.79s k=10 nq=1000 threads=1 ms=0.2437 recall=1.0000 workpct=1.350 | threads=32 ms=0.0149 recall=1.0000
+RESULT sift method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=9.49s k=10 nq=1000 threads=1 ms=5.9924 recall=1.0000 workpct=6.623 | threads=32 ms=0.9471 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.11s k=10 nq=1000 threads=1 ms=5.1528 recall=1.0000 workpct=5.650 | threads=32 ms=0.8040 recall=1.0000
+RESULT deep method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=7.53s k=10 nq=1000 threads=1 ms=11.2313 recall=1.0000 workpct=17.124 | threads=32 ms=1.6132 recall=1.0000
+RESULT deep method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=4.92s k=10 nq=1000 threads=1 ms=10.6714 recall=1.0000 workpct=16.221 | threads=32 ms=1.5251 recall=1.0000
+RESULT glove method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=7.78s k=10 nq=1000 threads=1 ms=23.0051 recall=1.0000 workpct=48.401 | threads=32 ms=4.1642 recall=1.0000
+RESULT glove method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=5.09s k=10 nq=1000 threads=1 ms=23.1910 recall=1.0000 workpct=48.664 | threads=32 ms=4.1338 recall=1.0000
+RESULT gist method=PAT nc=4 leaf=64 nodes=21845 depth=7 build=59.64s k=10 nq=1000 threads=1 ms=27.5275 recall=1.0000 workpct=4.307 | threads=32 ms=3.3831 recall=1.0000
+RESULT gist method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=37.74s k=10 nq=1000 threads=1 ms=25.4842 recall=1.0000 workpct=3.887 | threads=32 ms=3.2733 recall=1.0000
+fashion Panorama-flat levels=8 threads=1: batch 0.9100 ms/q (recall 1.0000) | one-by-one 0.9062 ms/q
+fashion Panorama-flat levels=16 threads=1: batch 0.4384 ms/q (recall 1.0000) | one-by-one 0.4592 ms/q
+fashion Panorama-ivf levels=8 threads=1: batch 0.9017 ms/q (recall 1.0000) | one-by-one 0.9663 ms/q
+fashion Panorama-ivf levels=16 threads=1: batch 0.4407 ms/q (recall 1.0000) | one-by-one 0.4850 ms/q
+fashion Panorama-flat levels=8 threads=32: batch 0.0738 ms/q (recall 1.0000) | one-by-one 0.9417 ms/q
+fashion Panorama-flat levels=16 threads=32: batch 0.0356 ms/q (recall 1.0000) | one-by-one 0.4425 ms/q
+fashion Panorama-ivf levels=8 threads=32: batch 0.0582 ms/q (recall 1.0000) | one-by-one 0.9998 ms/q
+fashion Panorama-ivf levels=16 threads=32: batch 0.0358 ms/q (recall 1.0000) | one-by-one 0.4730 ms/q
+sift Panorama-flat levels=8 threads=1: batch 6.5606 ms/q (recall 1.0000) | one-by-one 6.2230 ms/q
+sift Panorama-flat levels=16 threads=1: batch 6.6255 ms/q (recall 1.0000) | one-by-one 6.4402 ms/q
+sift Panorama-ivf levels=8 threads=1: batch 6.5537 ms/q (recall 1.0000) | one-by-one 6.5001 ms/q
+sift Panorama-ivf levels=16 threads=1: batch 5.9213 ms/q (recall 1.0000) | one-by-one 5.9004 ms/q
+sift Panorama-flat levels=8 threads=32: batch 0.3599 ms/q (recall 1.0000) | one-by-one 6.2443 ms/q
+sift Panorama-flat levels=16 threads=32: batch 0.4420 ms/q (recall 1.0000) | one-by-one 6.4782 ms/q
+sift Panorama-ivf levels=8 threads=32: batch 0.7531 ms/q (recall 1.0000) | one-by-one 6.6580 ms/q
+sift Panorama-ivf levels=16 threads=32: batch 0.5261 ms/q (recall 1.0000) | one-by-one 6.0314 ms/q
+deep Panorama-flat levels=8 threads=1: batch 8.1581 ms/q (recall 1.0000) | one-by-one 8.0917 ms/q
+deep Panorama-flat levels=16 threads=1: batch 9.8728 ms/q (recall 1.0000) | one-by-one 9.9227 ms/q
+deep Panorama-ivf levels=8 threads=1: batch 7.6051 ms/q (recall 1.0000) | one-by-one 7.8540 ms/q
+deep Panorama-ivf levels=16 threads=1: batch 8.8807 ms/q (recall 1.0000) | one-by-one 9.0513 ms/q
+deep Panorama-flat levels=8 threads=32: batch 0.6187 ms/q (recall 1.0000) | one-by-one 8.6493 ms/q
+deep Panorama-flat levels=16 threads=32: batch 0.7907 ms/q (recall 1.0000) | one-by-one 10.6677 ms/q
+deep Panorama-ivf levels=8 threads=32: batch 0.8770 ms/q (recall 1.0000) | one-by-one 8.1204 ms/q
+deep Panorama-ivf levels=16 threads=32: batch 1.0283 ms/q (recall 1.0000) | one-by-one 9.0829 ms/q
+glove Panorama-flat levels=10 threads=1: batch 19.3412 ms/q (recall 1.0000) | one-by-one 19.2196 ms/q
+glove Panorama-flat levels=20 threads=1: batch 26.3602 ms/q (recall 1.0000) | one-by-one 27.0641 ms/q
+glove Panorama-ivf levels=10 threads=1: batch 20.2336 ms/q (recall 1.0000) | one-by-one 20.2908 ms/q
+glove Panorama-ivf levels=20 threads=1: batch 27.9271 ms/q (recall 1.0000) | one-by-one 28.0350 ms/q
+glove Panorama-flat levels=10 threads=32: batch 1.3855 ms/q (recall 1.0000) | one-by-one 19.5416 ms/q
+glove Panorama-flat levels=20 threads=32: batch 1.9705 ms/q (recall 1.0000) | one-by-one 26.1088 ms/q
+glove Panorama-ivf levels=10 threads=32: batch 2.9097 ms/q (recall 1.0000) | one-by-one 19.8281 ms/q
+glove Panorama-ivf levels=20 threads=32: batch 3.5681 ms/q (recall 1.0000) | one-by-one 28.2892 ms/q
+gist Panorama-flat levels=8 threads=1: batch 28.7502 ms/q (recall 1.0000) | one-by-one 28.4758 ms/q
+gist Panorama-flat levels=16 threads=1: batch 16.8986 ms/q (recall 1.0000) | one-by-one 16.2612 ms/q
+gist Panorama-ivf levels=8 threads=1: batch 30.0415 ms/q (recall 1.0000) | one-by-one 30.4771 ms/q
+gist Panorama-ivf levels=16 threads=1: batch 17.0030 ms/q (recall 1.0000) | one-by-one 16.6897 ms/q
+gist Panorama-flat levels=8 threads=32: batch 2.0084 ms/q (recall 1.0000) | one-by-one 29.1229 ms/q
+gist Panorama-flat levels=16 threads=32: batch 1.0110 ms/q (recall 1.0000) | one-by-one 16.9454 ms/q
+gist Panorama-ivf levels=8 threads=32: batch 6.4239 ms/q (recall 1.0000) | one-by-one 30.6103 ms/q
+gist Panorama-ivf levels=16 threads=32: batch 3.4228 ms/q (recall 1.0000) | one-by-one 17.0265 ms/q
+RESULT fashion method=kdtree leaf=32 build=0.17s nq=200 threads=1 ms=7.5198 recall=1.0000 | threads=32 ms=0.8667 recall=1.0000
+RESULT sift method=kdtree leaf=32 build=0.77s nq=200 threads=1 ms=80.3133 recall=1.0000 | threads=32 ms=7.6135 recall=1.0000
+RESULT deep method=kdtree leaf=32 build=0.61s nq=200 threads=1 ms=121.6772 recall=1.0000 | threads=32 ms=9.9913 recall=1.0000
+RESULT glove method=kdtree leaf=32 build=0.60s nq=200 threads=1 ms=143.5925 recall=1.0000 | threads=32 ms=11.9059 recall=1.0000
+RESULT gist method=kdtree leaf=32 build=3.86s nq=200 threads=1 ms=532.4515 recall=1.0000 | threads=32 ms=63.7698 recall=1.0000
+RESULT fashion method=balltree leaf=40 build=2.6s nq=100 threads=1 ms=22.283 recall=1.0000
+RESULT sift method=balltree leaf=40 build=18.5s nq=100 threads=1 ms=128.647 recall=1.0000
+RESULT deep method=balltree leaf=40 build=11.8s nq=100 threads=1 ms=163.769 recall=1.0000
+RESULT glove method=balltree leaf=40 build=11.5s nq=100 threads=1 ms=167.733 recall=1.0000
+RESULT gist method=balltree leaf=40 build=144.3s nq=100 threads=1 ms=733.896 recall=1.0000
+RESULT fashion method=chiang ball=1 levels=[8, 16, 48] clusters=244 build=22.9s nq=100 k=10 workpct=3.881 recall=1.0000 python_ms=6.16
+RESULT fashion method=chiang ball=0 levels=[8, 16, 48] clusters=244 build=22.9s nq=100 k=10 workpct=3.384 recall=1.0000 python_ms=5.72
+RESULT sift method=chiang ball=1 levels=[8, 16, 40] clusters=1000 build=23.9s nq=100 k=10 workpct=6.506 recall=1.0000 python_ms=60.24
+RESULT sift method=chiang ball=0 levels=[8, 16, 40] clusters=1000 build=23.9s nq=100 k=10 workpct=9.437 recall=1.0000 python_ms=56.50
+RESULT deep method=chiang ball=1 levels=[8, 24, 40, 48] clusters=1000 build=14.7s nq=100 k=10 workpct=17.374 recall=1.0000 python_ms=98.99
+RESULT deep method=chiang ball=0 levels=[8, 24, 40, 48] clusters=1000 build=14.7s nq=100 k=10 workpct=19.183 recall=1.0000 python_ms=84.39
+RESULT glove method=chiang ball=1 levels=[24, 40, 50] clusters=1000 build=17.2s nq=100 k=10 workpct=76.185 recall=1.0000 python_ms=303.38
+RESULT glove method=chiang ball=0 levels=[24, 40, 50] clusters=1000 build=17.2s nq=100 k=10 workpct=76.327 recall=1.0000 python_ms=265.85
+RESULT gist method=chiang ball=1 levels=[8, 16, 40, 120] clusters=1000 build=203.3s nq=100 k=10 workpct=4.317 recall=1.0000 python_ms=192.60
+RESULT gist method=chiang ball=0 levels=[8, 16, 40, 120] clusters=1000 build=203.3s nq=100 k=10 workpct=4.211 recall=1.0000 python_ms=169.50
+ALLDONE

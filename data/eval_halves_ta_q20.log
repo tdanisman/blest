@@ -1,0 +1,12 @@
+﻿raw halves
+  built half 1: 72s height=5
+  built half 2: 73s height=5
+  raw halves: cost eq. 419,555 (median 426,926)  depth 282  seen 561  recall 1.000  5512 ms/q
+PCA even/odd comps
+  built half 1: 77s height=5
+  built half 2: 80s height=5
+  PCA even/odd comps: cost eq. 617,193 (median 652,293)  depth 103  seen 203  recall 1.000  7291 ms/q
+PCA top/bottom 64
+  built half 1: 70s height=5
+  built half 2: 245s height=13
+  PCA top/bottom 64: cost eq. 727,539 (median 731,827)  depth 45  seen 89  recall 1.000  9794 ms/q

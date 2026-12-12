@@ -1,0 +1,18 @@
+﻿
+=== fashion: N=60,000 D=784 
+intrinsic dim rho=9.1   PCA variance top16=76.5% top32=82.6% top64=88.1%
+FAISS IndexFlatL2: 1.62 ms/q batched, 7.94 ms/q one by one
+         flat PCA cascade 8->..->784  build       -  cost         974 ( 1.62% of N)  median         850  recall 1.000      3.7 ms/q
+                PCA trie b=4 leaf=64  build      0s  cost         450 ( 0.75% of N)  median         340  recall 1.000      4.8 ms/q
+              PCA trie b=16 leaf=256  build      0s  cost         631 ( 1.05% of N)  median         534  recall 1.000      2.7 ms/q
+   PCA-16 M-tree (+16-d leaf filter)  build      3s  cost       2,672 ( 4.45% of N)  median       1,879  recall 1.000      7.7 ms/q
+                     standard M-tree  build      8s  cost      17,688 (29.48% of N)  median      16,356  recall 1.000     25.4 ms/q
+
+=== glove: N=1,000,000 D=100 (angular -> unit vectors)
+intrinsic dim rho=105.3   PCA variance top16=26.3% top32=43.3% top64=72.7%
+FAISS IndexFlatL2: 1.25 ms/q batched, 15.62 ms/q one by one
+         flat PCA cascade 8->..->100  build       -  cost     751,068 (75.11% of N)  median     813,580  recall 1.000    343.9 ms/q
+                PCA trie b=4 leaf=64  build      1s  cost     521,767 (52.18% of N)  median     558,012  recall 1.000    499.2 ms/q
+              PCA trie b=16 leaf=256  build      0s  cost     525,520 (52.55% of N)  median     558,029  recall 1.000    230.4 ms/q
+   PCA-16 M-tree (+16-d leaf filter)  build     73s  cost   1,058,197 (105.82% of N)  median   1,151,795  recall 1.000    957.0 ms/q
+                     standard M-tree  build    135s  cost   1,015,475 (101.55% of N)  median   1,016,331  recall 1.000   1025.4 ms/q

@@ -1,0 +1,57 @@
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+  File "E:\Taner\MTREE\mlpack_bench.py", line 22
+    ap.add_argument("--trees", nargs="+", default=["kd", "ball"]  # cover tree segfaults in mlpack 4.8 (Windows wheel))
+                   ^
+SyntaxError: '(' was never closed
+MLPACKDONE

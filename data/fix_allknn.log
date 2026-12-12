@@ -1,0 +1,8 @@
+fashion PDX-BOND ivf order=0 groups=245: 1 thread 0.310 ms/q (recall 1.0000) | 32 threads 0.0254 ms/q (recall 1.0000)
+sift PDX-BOND ivf order=0 groups=2000: 1 thread 4.104 ms/q (recall 1.0000) | 32 threads 0.3169 ms/q (recall 1.0000)
+deep PDX-BOND ivf order=0 groups=2000: 1 thread 6.037 ms/q (recall 1.0000) | 32 threads 0.6496 ms/q (recall 1.0000)
+gist PDX-BOND ivf order=0 groups=2000: 1 thread 12.847 ms/q (recall 1.0000) | 32 threads 2.3155 ms/q (recall 1.0000)
+RESULT fashion method=PAT nc=16 leaf=64 nodes=1297 depth=3 build=1.81s k=10 nq=1000 threads=1 ms=0.2469 recall=1.0000 workpct=1.350 | threads=32 ms=0.0243 recall=1.0000
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.04s k=10 nq=1000 threads=1 ms=5.1543 recall=1.0000 workpct=5.650 | threads=32 ms=0.8008 recall=1.0000
+RESULT deep method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=4.93s k=10 nq=1000 threads=1 ms=10.7429 recall=1.0000 workpct=16.221 | threads=32 ms=1.5322 recall=1.0000
+RESULT gist method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=38.24s k=10 nq=1000 threads=1 ms=27.1640 recall=1.0000 workpct=3.887 | threads=32 ms=3.2577 recall=1.0000

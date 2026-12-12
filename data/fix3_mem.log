@@ -1,0 +1,26 @@
+MEM after_build_data_freed working_set_MB=201.4 peak_MB=380.8
+fashion N=60000 D=784 nq=1000 k=10 b=16 L=256 M=16 nodes=257 leaves=240 threads=32 tail=0 nobox=0 B=1000 build=0.12s
+MEM after_build_data_freed working_set_MB=669.9 peak_MB=1169.1
+sift N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.79s
+MEM after_build_data_freed working_set_MB=547.5 peak_MB=924.8
+deep N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=1.21s
+MEM after_build_data_freed working_set_MB=578.1 peak_MB=970.6
+glove N=1000000 D=100 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.70s
+MEM after_build_data_freed working_set_MB=3873.4 peak_MB=7543.3
+gist N=1000000 D=960 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.94s
+MEM after_build_data_freed working_set_MB=547.6 peak_MB=924.9
+deep1m N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.76s
+MEM after_build_data_freed working_set_MB=1091.2 peak_MB=1846.2
+deep2m N=2000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=12561 leaves=8192 threads=32 tail=0 nobox=0 B=1000 build=1.69s
+MEM after_build_data_freed working_set_MB=2719.3 peak_MB=4607.2
+deep5m N=5000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=24849 leaves=20480 threads=32 tail=0 nobox=0 B=1000 build=5.49s
+MEM after_build_data_freed working_set_MB=5427.7 peak_MB=9200.2
+deep10m N=9990000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=45329 leaves=40960 threads=32 tail=0 nobox=0 B=1000 build=10.70s
+MEM after_build_data_freed working_set_MB=670.3 peak_MB=1169.6
+bigann1m N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.74s
+MEM after_build_data_freed working_set_MB=1335.5 peak_MB=2335.0
+bigann2m N=2000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=12561 leaves=8192 threads=32 tail=0 nobox=0 B=1000 build=1.82s
+MEM after_build_data_freed working_set_MB=3329.9 peak_MB=5828.0
+bigann5m N=5000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=24849 leaves=20480 threads=32 tail=0 nobox=0 B=1000 build=5.16s
+MEM after_build_data_freed working_set_MB=6654.2 peak_MB=11651.0
+bigann10m N=10000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=45329 leaves=40960 threads=32 tail=0 nobox=0 B=1000 build=11.70s

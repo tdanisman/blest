@@ -1,0 +1,10 @@
+RESULT fashion method=chiang ball=1 levels=[8, 16, 48] clusters=244 build=22.9s nq=100 k=10 workpct=3.881 recall=1.0000 python_ms=6.16
+RESULT fashion method=chiang ball=0 levels=[8, 16, 48] clusters=244 build=22.9s nq=100 k=10 workpct=3.384 recall=1.0000 python_ms=5.72
+RESULT sift method=chiang ball=1 levels=[8, 16, 40] clusters=1000 build=23.9s nq=100 k=10 workpct=6.506 recall=1.0000 python_ms=60.24
+RESULT sift method=chiang ball=0 levels=[8, 16, 40] clusters=1000 build=23.9s nq=100 k=10 workpct=9.437 recall=1.0000 python_ms=56.50
+RESULT deep method=chiang ball=1 levels=[8, 24, 40, 48] clusters=1000 build=14.7s nq=100 k=10 workpct=17.374 recall=1.0000 python_ms=98.99
+RESULT deep method=chiang ball=0 levels=[8, 24, 40, 48] clusters=1000 build=14.7s nq=100 k=10 workpct=19.183 recall=1.0000 python_ms=84.39
+RESULT glove method=chiang ball=1 levels=[24, 40, 50] clusters=1000 build=17.2s nq=100 k=10 workpct=76.185 recall=1.0000 python_ms=303.38
+RESULT glove method=chiang ball=0 levels=[24, 40, 50] clusters=1000 build=17.2s nq=100 k=10 workpct=76.327 recall=1.0000 python_ms=265.85
+RESULT gist method=chiang ball=1 levels=[8, 16, 40, 120] clusters=1000 build=203.3s nq=100 k=10 workpct=4.317 recall=1.0000 python_ms=192.60
+RESULT gist method=chiang ball=0 levels=[8, 16, 40, 120] clusters=1000 build=203.3s nq=100 k=10 workpct=4.211 recall=1.0000 python_ms=169.50

@@ -1,0 +1,70 @@
+﻿loaded train (1000000, 128) float32
+    100,000 inserted      6.8s  height=4  dist/obj=137.9
+    200,000 inserted     14.1s  height=4  dist/obj=147.5
+    300,000 inserted     21.9s  height=4  dist/obj=155.8
+    400,000 inserted     29.8s  height=5  dist/obj=159.2
+    500,000 inserted     38.2s  height=5  dist/obj=161.8
+    600,000 inserted     46.8s  height=5  dist/obj=164.9
+    700,000 inserted     54.9s  height=5  dist/obj=164.9
+    800,000 inserted     63.1s  height=5  dist/obj=165.3
+    900,000 inserted     71.5s  height=5  dist/obj=166.2
+  1,000,000 inserted     79.8s  height=5  dist/obj=166.9
+{
+  "n": 1000000,
+  "capacity": 50,
+  "promote": "mM_RAD",
+  "build_seconds": 79.8,
+  "height": 5,
+  "splits": 58862,
+  "distance_computations": 166859030,
+  "levels": [
+    {
+      "nodes": 1,
+      "leaf": false,
+      "entries": 6,
+      "fill_mean": 6.0,
+      "fill_min": 6,
+      "fill_max": 6,
+      "radius_mean": 1473.4472001986724
+    },
+    {
+      "nodes": 6,
+      "leaf": false,
+      "entries": 158,
+      "fill_mean": 26.333333333333332,
+      "fill_min": 1,
+      "fill_max": 46,
+      "radius_mean": 963.9975879185614
+    },
+    {
+      "nodes": 158,
+      "leaf": false,
+      "entries": 3269,
+      "fill_mean": 20.689873417721518,
+      "fill_min": 1,
+      "fill_max": 49,
+      "radius_mean": 554.678175047405
+    },
+    {
+      "nodes": 3269,
+      "leaf": false,
+      "entries": 55433,
+      "fill_mean": 16.957173447537475,
+      "fill_min": 1,
+      "fill_max": 50,
+      "radius_mean": 255.1058988233917
+    },
+    {
+      "nodes": 55433,
+      "leaf": true,
+      "entries": 1000000,
+      "fill_mean": 18.03979578951166,
+      "fill_min": 1,
+      "fill_max": 50,
+      "radius_mean": null
+    }
+  ],
+  "verify_seconds": 2.0,
+  "verified": true
+}
+saved tree to data\mtree_sift1m_c50_mMRAD.pkl

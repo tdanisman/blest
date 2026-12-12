@@ -1,0 +1,8 @@
+MEM after_build_data_freed working_set_MB=245.5 peak_MB=604.4
+RESULT fashion method=PAT nc=16 leaf=64 nodes=1297 depth=3 build=1.83s k=10 nq=5000 threads=1 ms=0.2548 recall=1.0000 workpct=1.345 | threads=32 ms=0.0151 recall=1.0000
+MEM after_build_data_freed working_set_MB=509.2 peak_MB=1493.4
+RESULT sift method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=6.10s k=10 nq=5000 threads=1 ms=5.0217 recall=1.0000 workpct=5.365 | threads=32 ms=0.7946 recall=1.0000
+MEM after_build_data_freed working_set_MB=384.2 peak_MB=1124.2
+RESULT deep method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=4.90s k=10 nq=5000 threads=1 ms=11.5241 recall=1.0000 workpct=16.830 | threads=32 ms=1.6121 recall=1.0000
+MEM after_build_data_freed working_set_MB=3760.4 peak_MB=11092.3
+RESULT gist method=PAT nc=16 leaf=64 nodes=20753 depth=4 build=39.16s k=10 nq=5000 threads=1 ms=26.2399 recall=1.0000 workpct=3.772 | threads=32 ms=3.2389 recall=1.0000

@@ -1,0 +1,30 @@
+SPECTRUM fashion rho_real=8.5 rho_twin=9.6 E8=0.693 E16=0.765 E32=0.826 E64=0.881
+SPECTRUM sift rho_real=13.3 rho_twin=10.8 E8=0.585 E16=0.703 E32=0.827 E64=0.935
+SPECTRUM deep rho_real=65.9 rho_twin=47.2 E8=0.320 E16=0.480 E32=0.677 E64=0.897
+SPECTRUM glove rho_real=105.4 rho_twin=86.0 E8=0.162 E16=0.263 E32=0.432 E64=0.726
+SPECTRUM gist rho_real=9.9 rho_twin=22.0 E8=0.479 E16=0.584 E32=0.676 E64=0.774
+fashion_twin N=60000 D=784 nq=1000 k=10 b=16 L=256 M=16 nodes=273 leaves=256 threads=32 tail=0 nobox=0 B=1000 build=0.12s
+RESULT fashion_twin mode=single threads=1 min=0.3363 mean=0.3414 sd=0.0051 recall=1.0000 work=1185 workpct=1.974
+RESULT fashion_twin mode=single threads=32 min=0.0221 mean=0.0233 sd=0.0017 recall=1.0000
+RESULT fashion_twin mode=batch threads=1 min=0.1271 mean=0.1306 sd=0.0030 recall=1.0000 work=3160 workpct=5.266 rounds=5
+RESULT fashion_twin mode=batch threads=32 min=0.0181 mean=0.0193 sd=0.0016 recall=1.0000 work=3342 workpct=5.571 rounds=5
+sift_twin N=1000000 D=128 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.73s
+RESULT sift_twin mode=single threads=1 min=5.3144 mean=5.3396 sd=0.0244 recall=1.0000 work=93210 workpct=9.321
+RESULT sift_twin mode=single threads=32 min=0.6562 mean=0.6615 sd=0.0055 recall=1.0000
+RESULT sift_twin mode=batch threads=1 min=1.2105 mean=1.2219 sd=0.0099 recall=1.0000 work=171679 workpct=17.168 rounds=7
+RESULT sift_twin mode=batch threads=32 min=0.1443 mean=0.1482 sd=0.0037 recall=1.0000 work=172996 workpct=17.300 rounds=7
+deep_twin N=1000000 D=96 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.65s
+RESULT deep_twin mode=single threads=1 min=15.3438 mean=15.5857 sd=0.2482 recall=1.0000 work=277556 workpct=27.756
+RESULT deep_twin mode=single threads=32 min=2.1111 mean=2.1314 sd=0.0187 recall=1.0000
+RESULT deep_twin mode=batch threads=1 min=2.2658 mean=2.2742 sd=0.0073 recall=1.0000 work=464557 workpct=46.456 rounds=7
+RESULT deep_twin mode=batch threads=32 min=0.2405 mean=0.2492 sd=0.0135 recall=1.0000 work=467844 workpct=46.784 rounds=7
+glove_twin N=1000000 D=100 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=0.67s
+RESULT glove_twin mode=single threads=1 min=27.6971 mean=27.8430 sd=0.2312 recall=1.0000 work=614350 workpct=61.435
+RESULT glove_twin mode=single threads=32 min=5.6457 mean=5.6530 sd=0.0064 recall=1.0000
+RESULT glove_twin mode=batch threads=1 min=3.1345 mean=3.1385 sd=0.0042 recall=1.0000 work=747419 workpct=74.742 rounds=7
+RESULT glove_twin mode=batch threads=32 min=0.3120 mean=0.3135 sd=0.0013 recall=1.0000 work=756654 workpct=75.665 rounds=7
+gist_twin N=1000000 D=960 nq=1000 k=10 b=16 L=256 M=16 nodes=4369 leaves=4096 threads=32 tail=0 nobox=0 B=1000 build=2.55s
+RESULT gist_twin mode=single threads=1 min=19.0074 mean=19.3013 sd=0.3395 recall=1.0000 work=31739 workpct=3.174
+RESULT gist_twin mode=single threads=32 min=2.8516 mean=2.8634 sd=0.0132 recall=1.0000
+RESULT gist_twin mode=batch threads=1 min=2.9822 mean=2.9919 sd=0.0087 recall=1.0000 work=67964 workpct=6.796 rounds=7
+RESULT gist_twin mode=batch threads=32 min=0.3625 mean=0.3679 sd=0.0064 recall=1.0000 work=69017 workpct=6.902 rounds=7

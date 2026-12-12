@@ -1,0 +1,7 @@
+data/bin/
+data/*.hdf5
+data/bigann/
+third_party/
+*.exe
+*.obj
+__pycache__/

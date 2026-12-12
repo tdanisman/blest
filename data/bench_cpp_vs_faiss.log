@@ -1,0 +1,65 @@
+﻿fashion N=60000 D=784 nq=1000 b=16 L=256 nodes=273 threads=32 layout=vertical
+  build 0.06 s | work 648 full-dist eq (1.08% of N)
+  trie 1 thread : 0.189 ms/query  recall 1.0000
+  trie 32 threads: 0.0161 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 9.140 ms/query
+fashion N=60000 D=784 nq=1000 b=4 L=64 nodes=1365 threads=32 layout=vertical
+  build 0.07 s | work 582 full-dist eq (0.97% of N)
+  trie 1 thread : 0.184 ms/query  recall 1.0000
+  trie 32 threads: 0.0173 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 8.793 ms/query
+fashion N=60000 D=784 nq=1000
+  FAISS  1 thread(s): batch   0.2247 ms/query | one-by-one   10.274 ms/query | recall 1.0000
+  FAISS 32 thread(s): batch   0.1349 ms/query | one-by-one    7.554 ms/query | recall 1.0000
+sift N=1000000 D=128 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.50 s | work 58067 full-dist eq (5.81% of N)
+  trie 1 thread : 3.041 ms/query  recall 1.0000
+  trie 32 threads: 0.3853 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 24.274 ms/query
+sift N=1000000 D=128 nq=1000 b=4 L=64 nodes=21845 threads=32 layout=vertical
+  build 0.79 s | work 56954 full-dist eq (5.70% of N)
+  trie 1 thread : 3.756 ms/query  recall 1.0000
+  trie 32 threads: 0.3783 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 23.998 ms/query
+sift N=1000000 D=128 nq=1000
+  FAISS  1 thread(s): batch   1.2374 ms/query | one-by-one   27.777 ms/query | recall 1.0000
+  FAISS 32 thread(s): batch   0.5221 ms/query | one-by-one   17.105 ms/query | recall 1.0000
+deep N=1000000 D=96 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.46 s | work 157332 full-dist eq (15.73% of N)
+  trie 1 thread : 6.409 ms/query  recall 1.0000
+  trie 32 threads: 0.8543 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 18.633 ms/query
+deep N=1000000 D=96 nq=1000 b=4 L=64 nodes=21845 threads=32 layout=vertical
+  build 0.73 s | work 148112 full-dist eq (14.81% of N)
+  trie 1 thread : 7.806 ms/query  recall 1.0000
+  trie 32 threads: 0.8410 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 19.536 ms/query
+deep N=1000000 D=96 nq=1000
+  FAISS  1 thread(s): batch  21.3517 ms/query | one-by-one   22.433 ms/query | recall 1.0000
+  FAISS 32 thread(s): batch   0.3121 ms/query | one-by-one   12.707 ms/query | recall 1.0000
+glove N=1000000 D=100 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 0.46 s | work 521398 full-dist eq (52.14% of N)
+  trie 1 thread : 24.061 ms/query  recall 1.0000
+  trie 32 threads: 4.6288 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 19.712 ms/query
+glove N=1000000 D=100 nq=1000 b=4 L=64 nodes=21845 threads=32 layout=vertical
+  build 0.74 s | work 518119 full-dist eq (51.81% of N)
+  trie 1 thread : 28.924 ms/query  recall 1.0000
+  trie 32 threads: 4.8529 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 21.475 ms/query
+glove N=1000000 D=100 nq=1000
+  FAISS  1 thread(s): batch  22.0749 ms/query | one-by-one   22.162 ms/query | recall 1.0000
+  FAISS 32 thread(s): batch   0.3870 ms/query | one-by-one   13.402 ms/query | recall 1.0000
+gist N=1000000 D=960 nq=1000 b=16 L=256 nodes=4369 threads=32 layout=vertical
+  build 1.44 s | work 26797 full-dist eq (2.68% of N)
+  trie 1 thread : 15.288 ms/query  recall 1.0000
+  trie 32 threads: 2.2433 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 173.380 ms/query
+gist N=1000000 D=960 nq=1000 b=4 L=64 nodes=21845 threads=32 layout=vertical
+  build 1.77 s | work 27942 full-dist eq (2.79% of N)
+  trie 1 thread : 18.228 ms/query  recall 1.0000
+  trie 32 threads: 2.3053 ms/query (throughput)  recall 1.0000
+  brute force AVX2 1 thread: 172.299 ms/query
+gist N=1000000 D=960 nq=1000
+  FAISS  1 thread(s): batch   3.8436 ms/query | one-by-one  211.877 ms/query | recall 1.0000
+  FAISS 32 thread(s): batch   2.4354 ms/query | one-by-one  135.348 ms/query | recall 1.0000
