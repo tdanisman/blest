@@ -58,7 +58,7 @@ Tested on Windows 11, Intel Core i9-13900K, MSVC 14.44, Python 3.11.
 4. **Export**: `python export_bin.py sift gist glove fashion deep`, `python export_scale.py deep bigann`,
    `python gt100.py ...`, `python make_twins.py ...` (see each script's header).
 5. **Build**: `cmd /c cpp\build.bat` (and `build_pat.bat`, `build_kd.bat`, `build_pdx.bat`).
-6. **Run**: `bash run_strict.sh` (BLEST), `bash run_baselines.sh`, `bash run_scale.sh`, `bash run_mlpack.sh`.
+6. **Run**: `bash run_strict.sh` (BLEST), `bash run_faiss_main.sh` (FAISS, main table), `bash run_baselines.sh`, `bash run_scale.sh`, `bash run_mlpack.sh`.
 7. **Figures**: `python paper/make_figs.py` (reads `data/*.log`).
 
 `cpp/ptrie.exe` usage: `ptrie <bin_dir> <name> [b=16] [L=256] [threads=0 (all)] [mode=1]`; environment variables
