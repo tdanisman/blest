@@ -4,7 +4,7 @@
 
 Code, experiment scripts and raw result logs for the paper
 
-> T. Danışman, *BLEST: Batched exact nearest-neighbour search with index pruning at matrix-product speed*, submitted to Pattern Recognition.
+> T. Danışman, *BLEST: Batched exact nearest-neighbour search that executes index pruning as dense tiled computation*, submitted to Pattern Recognition.
 
 BLEST answers exact k-nearest-neighbour queries in batches. Points are organised in a trie over PCA coordinates whose
 nodes keep bounding boxes; a batch of queries is advanced in best-first rounds, the (leaf, query) pairs of a round
