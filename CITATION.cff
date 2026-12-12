@@ -9,6 +9,6 @@ authors:
 version: "1.1.0"
 date-released: "2026-12-12"
 license: MIT
-doi: "10.5281/zenodo.25121350"
+doi: "10.5281/zenodo.25121349"
 repository-code: "https://github.com/tdanisman/blest"
 keywords: ["exact nearest neighbour search", "k-NN graph", "PCA", "batched queries"]
