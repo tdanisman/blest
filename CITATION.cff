@@ -6,7 +6,7 @@ authors:
     given-names: "Taner"
     orcid: "https://orcid.org/0000-0002-3607-4058"
     affiliation: "Akdeniz University"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-12"
 license: MIT
 doi: "10.5281/zenodo.25121350"
