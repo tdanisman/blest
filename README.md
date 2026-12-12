@@ -1,5 +1,7 @@
 # BLEST — Batched Leaf-sharing Exact Search over a PCA Trie
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121350.svg)](https://doi.org/10.5281/zenodo.25121350)
+
 Code, experiment scripts and raw result logs for the paper
 
 > T. Danışman, *BLEST: Batched exact nearest-neighbour search with index pruning at matrix-product speed*, submitted to Pattern Recognition.
@@ -55,7 +57,7 @@ Tested on Windows 11, Intel Core i9-13900K, MSVC 14.44, Python 3.11.
 
 ## Citation
 
-See `CITATION.cff`. A Zenodo DOI will be added on release.
+See `CITATION.cff`. Archived on Zenodo: https://doi.org/10.5281/zenodo.25121350 (v1.0.0); the concept DOI https://doi.org/10.5281/zenodo.25121349 always resolves to the latest version.
 
 ## Licence
 
